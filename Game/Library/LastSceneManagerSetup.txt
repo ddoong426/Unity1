@@ -1,5 +1,5 @@
 sceneSetups:
-- path: Assets/Light/Scenes/Light Scene.unity
+- path: Assets/File Managerment/Scenes/File Managerment.unity
   isLoaded: 1
   isActive: 1
   isSubScene: 0

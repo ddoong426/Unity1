@@ -15,7 +15,7 @@ C:/Users/mom11/OneDrive/Desktop/Unity1/Unity1/Game
 -logFile
 Logs/AssetImportWorker0.log
 -srvPort
-55068
+52221
 Successfully changed project path to: C:/Users/mom11/OneDrive/Desktop/Unity1/Unity1/Game
 C:/Users/mom11/OneDrive/Desktop/Unity1/Unity1/Game
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
@@ -47,12 +47,12 @@ C:/Users/mom11/OneDrive/Desktop/Unity1/Unity1/Game
     "memorysetup-temp-allocator-size-cloud-worker=32768"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gfx=262144"
-Player connection [28788] Host "[IP] 192.168.55.25 [Port] 0 [Flags] 2 [Guid] 2242170336 [EditorId] 2242170336 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-2ISTB32) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+Player connection [14060] Host "[IP] 192.168.55.25 [Port] 0 [Flags] 2 [Guid] 4087155558 [EditorId] 4087155558 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-2ISTB32) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
 
-Player connection [28788] Host "[IP] 192.168.55.25 [Port] 0 [Flags] 2 [Guid] 2242170336 [EditorId] 2242170336 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-2ISTB32) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [14060] Host "[IP] 192.168.55.25 [Port] 0 [Flags] 2 [Guid] 4087155558 [EditorId] 4087155558 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-2ISTB32) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
 
 [Physics::Module] Initialized MultithreadedJobDispatcher with {0} workers.
-Refreshing native plugins compatible for Editor in 35.50 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 38.94 ms, found 3 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 2021.3.30f1 (b4360d7cdac4)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2021.3.30f1/Editor/Data/Resources/UnitySubsystems
@@ -68,37 +68,37 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2021.3.30f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2021.3.30f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/2021.3.30f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56264
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56260
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/2021.3.30f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.003121 seconds.
+Registered in 0.002769 seconds.
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 34.92 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 35.99 ms, found 3 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
-- Completed reload, in  0.340 seconds
+- Completed reload, in  0.338 seconds
 Domain Reload Profiling:
-	ReloadAssembly (340ms)
-		BeginReloadAssembly (59ms)
+	ReloadAssembly (338ms)
+		BeginReloadAssembly (56ms)
 			ExecutionOrderSort (0ms)
 			DisableScriptedObjects (0ms)
 			BackupInstance (0ms)
 			ReleaseScriptingObjects (0ms)
 			CreateAndSetChildDomain (0ms)
-		EndReloadAssembly (226ms)
-			LoadAssemblies (58ms)
+		EndReloadAssembly (228ms)
+			LoadAssemblies (54ms)
 			RebuildTransferFunctionScriptingTraits (0ms)
-			SetupTypeCache (59ms)
+			SetupTypeCache (55ms)
 			ReleaseScriptCaches (0ms)
 			RebuildScriptCaches (15ms)
-			SetupLoadedEditorAssemblies (129ms)
+			SetupLoadedEditorAssemblies (135ms)
 				LogAssemblyErrors (0ms)
-				InitializePlatformSupportModulesInManaged (4ms)
+				InitializePlatformSupportModulesInManaged (5ms)
 				SetLoadedEditorAssemblies (0ms)
-				RefreshPlugins (35ms)
+				RefreshPlugins (36ms)
 				BeforeProcessingInitializeOnLoad (1ms)
-				ProcessInitializeOnLoadAttributes (62ms)
+				ProcessInitializeOnLoadAttributes (66ms)
 				ProcessInitializeOnLoadMethodAttributes (27ms)
 				AfterProcessingInitializeOnLoad (0ms)
 				EditorAssembliesLoaded (0ms)
@@ -106,266 +106,52 @@ Domain Reload Profiling:
 			AwakeInstancesAfterBackupRestoration (0ms)
 Platform modules already initialized, skipping
 Registering precompiled user dll's ...
-Registered in 0.002791 seconds.
+Registered in 0.002668 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.33 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 0.30 ms, found 3 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Package Manager log level set to [2]
 [Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Cannot connect to Unity Package Manager local server
 Mono: successfully reloaded assembly
-- Completed reload, in  0.971 seconds
+- Completed reload, in  0.956 seconds
 Domain Reload Profiling:
-	ReloadAssembly (971ms)
-		BeginReloadAssembly (110ms)
+	ReloadAssembly (956ms)
+		BeginReloadAssembly (74ms)
 			ExecutionOrderSort (0ms)
 			DisableScriptedObjects (3ms)
 			BackupInstance (0ms)
 			ReleaseScriptingObjects (0ms)
-			CreateAndSetChildDomain (13ms)
-		EndReloadAssembly (801ms)
-			LoadAssemblies (65ms)
-			RebuildTransferFunctionScriptingTraits (0ms)
-			SetupTypeCache (170ms)
-			ReleaseScriptCaches (0ms)
-			RebuildScriptCaches (31ms)
-			SetupLoadedEditorAssemblies (530ms)
-				LogAssemblyErrors (0ms)
-				InitializePlatformSupportModulesInManaged (3ms)
-				SetLoadedEditorAssemblies (0ms)
-				RefreshPlugins (0ms)
-				BeforeProcessingInitializeOnLoad (41ms)
-				ProcessInitializeOnLoadAttributes (471ms)
-				ProcessInitializeOnLoadMethodAttributes (10ms)
-				AfterProcessingInitializeOnLoad (4ms)
-				EditorAssembliesLoaded (0ms)
-			ExecutionOrderSort2 (0ms)
-			AwakeInstancesAfterBackupRestoration (3ms)
-Platform modules already initialized, skipping
-========================================================================
-Worker process is ready to serve import requests
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
-Refreshing native plugins compatible for Editor in 0.36 ms, found 3 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 3083 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 22 unused Assets / (46.7 KB). Loaded Objects now: 3565.
-Memory consumption went from 123.2 MB to 123.1 MB.
-Total: 1.789900 ms (FindLiveObjects: 0.149900 ms CreateObjectMapping: 0.041000 ms MarkObjects: 1.541800 ms  DeleteObjects: 0.056300 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
-  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
-  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
-  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
-  custom:CustomObjectIndexerAttribute: bc11b3a6c3213fcdd17b65e7da85e133 -> 
-  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
-  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
-  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
-  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
-  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.002999 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.31 ms, found 3 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Cannot connect to Unity Package Manager local server
-Mono: successfully reloaded assembly
-- Completed reload, in  0.900 seconds
-Domain Reload Profiling:
-	ReloadAssembly (900ms)
-		BeginReloadAssembly (89ms)
-			ExecutionOrderSort (0ms)
-			DisableScriptedObjects (3ms)
-			BackupInstance (0ms)
-			ReleaseScriptingObjects (0ms)
-			CreateAndSetChildDomain (19ms)
-		EndReloadAssembly (760ms)
+			CreateAndSetChildDomain (11ms)
+		EndReloadAssembly (822ms)
 			LoadAssemblies (56ms)
 			RebuildTransferFunctionScriptingTraits (0ms)
-			SetupTypeCache (151ms)
-			ReleaseScriptCaches (1ms)
-			RebuildScriptCaches (23ms)
-			SetupLoadedEditorAssemblies (522ms)
+			SetupTypeCache (189ms)
+			ReleaseScriptCaches (0ms)
+			RebuildScriptCaches (30ms)
+			SetupLoadedEditorAssemblies (539ms)
 				LogAssemblyErrors (0ms)
 				InitializePlatformSupportModulesInManaged (3ms)
 				SetLoadedEditorAssemblies (0ms)
 				RefreshPlugins (0ms)
-				BeforeProcessingInitializeOnLoad (33ms)
-				ProcessInitializeOnLoadAttributes (469ms)
-				ProcessInitializeOnLoadMethodAttributes (11ms)
+				BeforeProcessingInitializeOnLoad (39ms)
+				ProcessInitializeOnLoadAttributes (481ms)
+				ProcessInitializeOnLoadMethodAttributes (12ms)
 				AfterProcessingInitializeOnLoad (4ms)
-				EditorAssembliesLoaded (0ms)
-			ExecutionOrderSort2 (0ms)
-			AwakeInstancesAfterBackupRestoration (3ms)
-Platform modules already initialized, skipping
-Refreshing native plugins compatible for Editor in 0.32 ms, found 3 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 3063 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 17 unused Assets / (21.9 KB). Loaded Objects now: 3568.
-Memory consumption went from 121.7 MB to 121.6 MB.
-Total: 1.564900 ms (FindLiveObjects: 0.136900 ms CreateObjectMapping: 0.043100 ms MarkObjects: 1.371300 ms  DeleteObjects: 0.012700 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
-  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
-  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
-  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
-  custom:CustomObjectIndexerAttribute: bc11b3a6c3213fcdd17b65e7da85e133 -> 
-  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
-  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
-  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
-  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
-  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-========================================================================
-Received Import Request.
-  Time since last request: 31444.520616 seconds.
-  path: Assets/Light/Scripts/Movement.cs
-  artifactKey: Guid(cf434aa4020f2bb4da03bb595fa40240) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Number of updated assets reloaded before import = 0
-Start importing Assets/Light/Scripts/Movement.cs using Guid(cf434aa4020f2bb4da03bb595fa40240) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8c03d397ab0d39669f3c13d879d9064f') in 0.026343 seconds 
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.002995 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.36 ms, found 3 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Cannot connect to Unity Package Manager local server
-Mono: successfully reloaded assembly
-- Completed reload, in  0.893 seconds
-Domain Reload Profiling:
-	ReloadAssembly (893ms)
-		BeginReloadAssembly (90ms)
-			ExecutionOrderSort (0ms)
-			DisableScriptedObjects (3ms)
-			BackupInstance (0ms)
-			ReleaseScriptingObjects (0ms)
-			CreateAndSetChildDomain (20ms)
-		EndReloadAssembly (751ms)
-			LoadAssemblies (57ms)
-			RebuildTransferFunctionScriptingTraits (0ms)
-			SetupTypeCache (146ms)
-			ReleaseScriptCaches (1ms)
-			RebuildScriptCaches (26ms)
-			SetupLoadedEditorAssemblies (514ms)
-				LogAssemblyErrors (0ms)
-				InitializePlatformSupportModulesInManaged (3ms)
-				SetLoadedEditorAssemblies (0ms)
-				RefreshPlugins (0ms)
-				BeforeProcessingInitializeOnLoad (35ms)
-				ProcessInitializeOnLoadAttributes (462ms)
-				ProcessInitializeOnLoadMethodAttributes (10ms)
-				AfterProcessingInitializeOnLoad (4ms)
-				EditorAssembliesLoaded (0ms)
-			ExecutionOrderSort2 (0ms)
-			AwakeInstancesAfterBackupRestoration (3ms)
-Platform modules already initialized, skipping
-Refreshing native plugins compatible for Editor in 0.32 ms, found 3 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 3063 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 17 unused Assets / (21.9 KB). Loaded Objects now: 3571.
-Memory consumption went from 121.7 MB to 121.7 MB.
-Total: 1.595600 ms (FindLiveObjects: 0.142500 ms CreateObjectMapping: 0.045500 ms MarkObjects: 1.393500 ms  DeleteObjects: 0.013100 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
-  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
-  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
-  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
-  custom:CustomObjectIndexerAttribute: bc11b3a6c3213fcdd17b65e7da85e133 -> 
-  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
-  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
-  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
-  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
-  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-========================================================================
-Received Import Request.
-  Time since last request: 646.231348 seconds.
-  path: Assets/Light/Scenes/Light Scene
-  artifactKey: Guid(f8ed92373bfec94418aa8e93a5591d91) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Number of updated assets reloaded before import = 0
-Start importing Assets/Light/Scenes/Light Scene using Guid(f8ed92373bfec94418aa8e93a5591d91) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6e816beb29f3a144dbb55998d5755340') in 0.013342 seconds 
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time since last request: 0.059988 seconds.
-  path: Assets/Light/Scenes/Light Scene/LightingData.asset
-  artifactKey: Guid(591491263cce9c842ac8cf5a76202ce9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Number of updated assets reloaded before import = 0
-Start importing Assets/Light/Scenes/Light Scene/LightingData.asset using Guid(591491263cce9c842ac8cf5a76202ce9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '801c5dfacf48ee7721c6a6c23bfef355') in 0.013993 seconds 
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time since last request: 0.000020 seconds.
-  path: Assets/Light/Scenes/Light Scene/Lightmap-0_comp_light.exr
-  artifactKey: Guid(fac8f963675badc45a49502547d4db7b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Number of updated assets reloaded before import = 0
-Start importing Assets/Light/Scenes/Light Scene/Lightmap-0_comp_light.exr using Guid(fac8f963675badc45a49502547d4db7b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '17a45449038b880bc37b9583edd1a4b5') in 0.049820 seconds 
-Number of asset objects unloaded after import = 2
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Light/Scenes/Light Scene/ReflectionProbe-0.exr
-  artifactKey: Guid(4274fd722aa68ef43855fecc7278c605) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Number of updated assets reloaded before import = 0
-Start importing Assets/Light/Scenes/Light Scene/ReflectionProbe-0.exr using Guid(4274fd722aa68ef43855fecc7278c605) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '19505d88dcd80d1c1cd236bb45dd5742') in 0.024553 seconds 
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.002862 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.32 ms, found 3 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Cannot connect to Unity Package Manager local server
-Mono: successfully reloaded assembly
-- Completed reload, in  0.923 seconds
-Domain Reload Profiling:
-	ReloadAssembly (923ms)
-		BeginReloadAssembly (93ms)
-			ExecutionOrderSort (0ms)
-			DisableScriptedObjects (3ms)
-			BackupInstance (0ms)
-			ReleaseScriptingObjects (0ms)
-			CreateAndSetChildDomain (21ms)
-		EndReloadAssembly (778ms)
-			LoadAssemblies (58ms)
-			RebuildTransferFunctionScriptingTraits (0ms)
-			SetupTypeCache (156ms)
-			ReleaseScriptCaches (1ms)
-			RebuildScriptCaches (23ms)
-			SetupLoadedEditorAssemblies (531ms)
-				LogAssemblyErrors (0ms)
-				InitializePlatformSupportModulesInManaged (4ms)
-				SetLoadedEditorAssemblies (0ms)
-				RefreshPlugins (0ms)
-				BeforeProcessingInitializeOnLoad (36ms)
-				ProcessInitializeOnLoadAttributes (473ms)
-				ProcessInitializeOnLoadMethodAttributes (13ms)
-				AfterProcessingInitializeOnLoad (5ms)
 				EditorAssembliesLoaded (0ms)
 			ExecutionOrderSort2 (0ms)
 			AwakeInstancesAfterBackupRestoration (4ms)
 Platform modules already initialized, skipping
-Refreshing native plugins compatible for Editor in 0.41 ms, found 3 plugins.
+========================================================================
+Worker process is ready to serve import requests
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Refreshing native plugins compatible for Editor in 0.39 ms, found 3 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 3063 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 17 unused Assets / (21.9 KB). Loaded Objects now: 3610.
-Memory consumption went from 126.4 MB to 126.4 MB.
-Total: 1.556100 ms (FindLiveObjects: 0.149700 ms CreateObjectMapping: 0.039600 ms MarkObjects: 1.355000 ms  DeleteObjects: 0.011200 ms)
+Unloading 3083 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 22 unused Assets / (46.6 KB). Loaded Objects now: 3566.
+Memory consumption went from 123.1 MB to 123.1 MB.
+Total: 1.935800 ms (FindLiveObjects: 0.138700 ms CreateObjectMapping: 0.039500 ms MarkObjects: 1.686000 ms  DeleteObjects: 0.070800 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
@@ -381,9 +167,149 @@ AssetImportParameters requested are different than current active one (requested
   custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
 ========================================================================
 Received Import Request.
-  Time since last request: 188.750159 seconds.
-  path: Assets/Light/Scripts/Movement.cs
-  artifactKey: Guid(cf434aa4020f2bb4da03bb595fa40240) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+  Time since last request: 16379.823833 seconds.
+  path: Assets/New Folder
+  artifactKey: Guid(14a3c9385f1a6604cbeaa5523e1296ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
 Number of updated assets reloaded before import = 0
-Start importing Assets/Light/Scripts/Movement.cs using Guid(cf434aa4020f2bb4da03bb595fa40240) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '71c2fc298192b83c9a564dc40956defe') in 0.005889 seconds 
+Start importing Assets/New Folder using Guid(14a3c9385f1a6604cbeaa5523e1296ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '66d6f96e2c1ca642585397a46df30a49') in 0.009101 seconds 
 Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 10.047597 seconds.
+  path: Assets/File Managerment
+  artifactKey: Guid(14a3c9385f1a6604cbeaa5523e1296ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/File Managerment using Guid(14a3c9385f1a6604cbeaa5523e1296ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'df2f097b078b8b24d0c8570acb040c48') in 0.006329 seconds 
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 6.913672 seconds.
+  path: Assets/File Managerment/Scene
+  artifactKey: Guid(b4698fb4f17d2d8439ca818735b1c278) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/File Managerment/Scene using Guid(b4698fb4f17d2d8439ca818735b1c278) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '30040fc00a9c9937eb09effba5a8045d') in 0.006103 seconds 
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 3.454351 seconds.
+  path: Assets/File Managerment/Scenes
+  artifactKey: Guid(b4698fb4f17d2d8439ca818735b1c278) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/File Managerment/Scenes using Guid(b4698fb4f17d2d8439ca818735b1c278) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '52d13451bcd4278162ae9b31ee173ca3') in 0.005762 seconds 
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 9.726284 seconds.
+  path: Assets/File Managerment/Scenes/File Managerment.unity
+  artifactKey: Guid(b4b58f12356a22b438850c113596fc82) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/File Managerment/Scenes/File Managerment.unity using Guid(b4b58f12356a22b438850c113596fc82) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9edd2d941f7e81bafe952351e4c23549') in 0.006624 seconds 
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 11.875597 seconds.
+  path: Assets/File Managerment/Skripts
+  artifactKey: Guid(3a3f6a675c3f0944e8d5604d525a6081) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/File Managerment/Skripts using Guid(3a3f6a675c3f0944e8d5604d525a6081) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '550c511eb299cb12cc697a5d5ec8e069') in 0.006092 seconds 
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 10.933325 seconds.
+  path: Assets/File Managerment/Scripts
+  artifactKey: Guid(3a3f6a675c3f0944e8d5604d525a6081) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/File Managerment/Scripts using Guid(3a3f6a675c3f0944e8d5604d525a6081) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd285bbf787bc6db750cf9abb897d9c0c') in 0.005524 seconds 
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 204.692472 seconds.
+  path: Assets/File Managerment/Catgear Games/Model Pack 1
+  artifactKey: Guid(1c15d34a4cbbc8d4abccfacc0fe82e2b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/File Managerment/Catgear Games/Model Pack 1 using Guid(1c15d34a4cbbc8d4abccfacc0fe82e2b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '20b33fce5e94d68d51626bb1655c4a27') in 0.007369 seconds 
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 28.508286 seconds.
+  path: Assets/File Managerment/Catgear Games/Model Pack 1/Chili
+  artifactKey: Guid(92059e520cd224dcbbe7a80843775c9e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/File Managerment/Catgear Games/Model Pack 1/Chili using Guid(92059e520cd224dcbbe7a80843775c9e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '66aa06a37c79e9a89b2907a061964087') in 0.006127 seconds 
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.108265 seconds.
+  path: Assets/File Managerment/Catgear Games/Model Pack 1/Chili/01_Chili_Attack.fbx
+  artifactKey: Guid(f494513d99f194dbf91c449ca35c98c3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/File Managerment/Catgear Games/Model Pack 1/Chili/01_Chili_Attack.fbx using Guid(f494513d99f194dbf91c449ca35c98c3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '06ca0effd2d87154ff9e29d60995fadb') in 0.165551 seconds 
+Number of asset objects unloaded after import = 53
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/File Managerment/Catgear Games/Model Pack 1/Chili/04_Chili_Damaged.fbx
+  artifactKey: Guid(ae19d7808f4e04ced914150e0658b480) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/File Managerment/Catgear Games/Model Pack 1/Chili/04_Chili_Damaged.fbx using Guid(ae19d7808f4e04ced914150e0658b480) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0735d6038c960e259a1e522723b75362') in 0.034431 seconds 
+Number of asset objects unloaded after import = 53
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/File Managerment/Catgear Games/Model Pack 1/Chili/06_Chili_Death  .fbx
+  artifactKey: Guid(e53bf424286244bab84ee3497da85705) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/File Managerment/Catgear Games/Model Pack 1/Chili/06_Chili_Death  .fbx using Guid(e53bf424286244bab84ee3497da85705) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a7fd21101ca109554605ba18a829029c') in 0.023492 seconds 
+Number of asset objects unloaded after import = 53
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/File Managerment/Catgear Games/Model Pack 1/Chili/05_Chil_Idle .fbx
+  artifactKey: Guid(e5c60cd14be874043a2a90ab05f01640) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/File Managerment/Catgear Games/Model Pack 1/Chili/05_Chil_Idle .fbx using Guid(e5c60cd14be874043a2a90ab05f01640) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6337f237e32b992aab22e22ee6fc96db') in 0.045762 seconds 
+Number of asset objects unloaded after import = 53
+========================================================================
+Received Import Request.
+  Time since last request: 9.170940 seconds.
+  path: Assets/File Managerment/Catgear Games/Model Pack 1/Eggy/02_Eggy_Attack.fbx
+  artifactKey: Guid(72f513806965d445fa6ec4e6fae20d02) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/File Managerment/Catgear Games/Model Pack 1/Eggy/02_Eggy_Attack.fbx using Guid(72f513806965d445fa6ec4e6fae20d02) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'df2dcb3b55a49c1bf8f10713bdd30e75') in 0.019453 seconds 
+Number of asset objects unloaded after import = 75
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/File Managerment/Catgear Games/Model Pack 1/Eggy/05_Eggy_Death.fbx
+  artifactKey: Guid(13587287f967040ba86055414f277bbf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/File Managerment/Catgear Games/Model Pack 1/Eggy/05_Eggy_Death.fbx using Guid(13587287f967040ba86055414f277bbf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7520fa3ba3853c64c0b0edb35f1a205e') in 0.020599 seconds 
+Number of asset objects unloaded after import = 75
+========================================================================
+Received Import Request.
+  Time since last request: 3.335355 seconds.
+  path: Assets/File Managerment/Catgear Games/Model Pack 1/Kiwi/02_Kiwi_Walk.fbx
+  artifactKey: Guid(ba506794bdf5d450d83396020368e1d4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/File Managerment/Catgear Games/Model Pack 1/Kiwi/02_Kiwi_Walk.fbx using Guid(ba506794bdf5d450d83396020368e1d4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '45cef72f744b0806321bf09fa7d4c56b') in 0.027003 seconds 
+Number of asset objects unloaded after import = 65
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/File Managerment/Catgear Games/Model Pack 1/Kiwi/Kiwi_diffuse_new.jpg
+  artifactKey: Guid(4384b0a6703134debadf9d98b87124d8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/File Managerment/Catgear Games/Model Pack 1/Kiwi/Kiwi_diffuse_new.jpg using Guid(4384b0a6703134debadf9d98b87124d8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8963c51a262573c2c6729fdde1106151') in 0.023766 seconds 
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 7.098314 seconds.
+  path: Assets/File Managerment/Catgear Games/Model Pack 1/Langsat/02_Langsat_Attack.fbx
+  artifactKey: Guid(e84e301c290664629899e09353ee57b9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/File Managerment/Catgear Games/Model Pack 1/Langsat/02_Langsat_Attack.fbx using Guid(e84e301c290664629899e09353ee57b9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '70e50ed751d23d99a02477de8badaef6') in 0.036994 seconds 
+Number of asset objects unloaded after import = 111
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
