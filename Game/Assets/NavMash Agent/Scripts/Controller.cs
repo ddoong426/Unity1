@@ -1,0 +1,27 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.AI;
+
+public class Controller : MonoBehaviour
+{
+    public int count;
+    public Transform[] point;
+    public NavMeshAgent navMeshAgent;
+
+    // Start is called before the first frame update
+    void Start()
+    {
+        InvokeRepeating("Move", 1, 5f);
+    }
+
+    private void Move()
+    {
+        if(navMeshAgent.velocity==Vector3.zero)
+        {
+            count = 0;
+        }
+
+        navMeshAgent.SetDestination(point[count++].position);
+    }
+}
