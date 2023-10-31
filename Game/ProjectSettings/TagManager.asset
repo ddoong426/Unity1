@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Pillar
   - Billiar Ball
+  - Collision
   layers:
   - Default
   - TransparentFX

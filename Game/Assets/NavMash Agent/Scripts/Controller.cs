@@ -19,7 +19,10 @@ public class Controller : MonoBehaviour
     {
         if(navMeshAgent.velocity==Vector3.zero)
         {
-            count = 0;
+            if (point.Length <= count)
+            {
+                count = 0;
+            }
         }
 
         navMeshAgent.SetDestination(point[count++].position);
