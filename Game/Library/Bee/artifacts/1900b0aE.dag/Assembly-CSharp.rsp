@@ -352,6 +352,7 @@
 "Assets/Battle Game/Kawaii Slimes/Cameras/Scripts/PivotBasedCameraRig.cs"
 "Assets/Battle Game/Scripts/BattleUnit.cs"
 "Assets/Battle Game/Scripts/EnemyUnit.cs"
+"Assets/Battle Game/Scripts/HPBar.cs"
 "Assets/Battle Game/Scripts/MyUnit.cs"
 "Assets/File Managerment/Scripts/CSVReader.cs"
 "Assets/File Managerment/Scripts/Manager/SelectManager.cs"
