@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 
 [RequireComponent(typeof(HPBar))]
+[RequireComponent(typeof(HPBar))]
 public class MyUnit : BattleUnit
 {
     HPBar hpBar;

@@ -6,9 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/File Managerment/Scenes/Title.unity
-    guid: 915095a4cc43d01439dad0ef41a668f5
+    path: Assets/Battle Game/Scenes/Title.unity
+    guid: 8118bd733c3d00543a590ca9c927e608
   - enabled: 1
-    path: Assets/File Managerment/Scenes/File Managerment.unity
-    guid: b4b58f12356a22b438850c113596fc82
+    path: Assets/Battle Game/Scenes/Battle Game Scene.unity
+    guid: 6eede4cca3099124aa45fdf14af0bd16
   m_configObjects: {}

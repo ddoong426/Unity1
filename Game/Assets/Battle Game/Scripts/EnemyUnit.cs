@@ -4,13 +4,15 @@ using UnityEngine;
 
 public class EnemyUnit : BattleUnit
 {
+    protected HPBar hpBar;
+
     // Start is called before the first frame update
     void Start()
     {
         health = 100;
         attack = 5;
         speed = 1.0f;
-
+        hpBar = GetComponent<HPBar>();
         animator.runtimeAnimatorController = (RuntimeAnimatorController)Resources.Load("Enemy Unit Animator");
     }
 

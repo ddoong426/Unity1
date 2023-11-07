@@ -6,7 +6,7 @@ using UnityEngine.UI;
 public class HPBar : MonoBehaviour
 {
     [SerializeField] Slider HpBar;
-    
+
     public void CurrentHP(float HP,float maxHP)
     {
         // Unit 체력 / Unit 맥스 체력
