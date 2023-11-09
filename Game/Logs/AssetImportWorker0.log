@@ -15,7 +15,7 @@ C:/Users/mom11/OneDrive/Desktop/Unity1/Unity1/Game
 -logFile
 Logs/AssetImportWorker0.log
 -srvPort
-65137
+65169
 Successfully changed project path to: C:/Users/mom11/OneDrive/Desktop/Unity1/Unity1/Game
 C:/Users/mom11/OneDrive/Desktop/Unity1/Unity1/Game
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
@@ -47,12 +47,12 @@ C:/Users/mom11/OneDrive/Desktop/Unity1/Unity1/Game
     "memorysetup-temp-allocator-size-cloud-worker=32768"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gfx=262144"
-Player connection [21792] Host "[IP] 192.168.55.25 [Port] 0 [Flags] 2 [Guid] 2903746203 [EditorId] 2903746203 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-2ISTB32) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+Player connection [1332] Host "[IP] 192.168.55.25 [Port] 0 [Flags] 2 [Guid] 2595441249 [EditorId] 2595441249 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-2ISTB32) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
 
-Player connection [21792] Host "[IP] 192.168.55.25 [Port] 0 [Flags] 2 [Guid] 2903746203 [EditorId] 2903746203 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-2ISTB32) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [1332] Host "[IP] 192.168.55.25 [Port] 0 [Flags] 2 [Guid] 2595441249 [EditorId] 2595441249 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-2ISTB32) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
 
 [Physics::Module] Initialized MultithreadedJobDispatcher with {0} workers.
-Refreshing native plugins compatible for Editor in 44.37 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 40.18 ms, found 3 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 2021.3.30f1 (b4360d7cdac4)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2021.3.30f1/Editor/Data/Resources/UnitySubsystems
@@ -68,37 +68,37 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2021.3.30f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2021.3.30f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/2021.3.30f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56816
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56252
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/2021.3.30f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.005783 seconds.
+Registered in 0.002660 seconds.
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 36.86 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 37.53 ms, found 3 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Mono: successfully reloaded assembly
-- Completed reload, in  0.359 seconds
+- Completed reload, in  0.347 seconds
 Domain Reload Profiling:
-	ReloadAssembly (360ms)
-		BeginReloadAssembly (58ms)
+	ReloadAssembly (347ms)
+		BeginReloadAssembly (62ms)
 			ExecutionOrderSort (0ms)
 			DisableScriptedObjects (0ms)
 			BackupInstance (0ms)
 			ReleaseScriptingObjects (0ms)
-			CreateAndSetChildDomain (0ms)
-		EndReloadAssembly (236ms)
-			LoadAssemblies (56ms)
+			CreateAndSetChildDomain (1ms)
+		EndReloadAssembly (231ms)
+			LoadAssemblies (60ms)
 			RebuildTransferFunctionScriptingTraits (0ms)
-			SetupTypeCache (62ms)
+			SetupTypeCache (59ms)
 			ReleaseScriptCaches (0ms)
 			RebuildScriptCaches (15ms)
-			SetupLoadedEditorAssemblies (135ms)
+			SetupLoadedEditorAssemblies (134ms)
 				LogAssemblyErrors (0ms)
 				InitializePlatformSupportModulesInManaged (4ms)
 				SetLoadedEditorAssemblies (0ms)
-				RefreshPlugins (37ms)
+				RefreshPlugins (38ms)
 				BeforeProcessingInitializeOnLoad (1ms)
-				ProcessInitializeOnLoadAttributes (65ms)
+				ProcessInitializeOnLoadAttributes (63ms)
 				ProcessInitializeOnLoadMethodAttributes (28ms)
 				AfterProcessingInitializeOnLoad (0ms)
 				EditorAssembliesLoaded (0ms)
@@ -106,261 +106,52 @@ Domain Reload Profiling:
 			AwakeInstancesAfterBackupRestoration (0ms)
 Platform modules already initialized, skipping
 Registering precompiled user dll's ...
-Registered in 0.002814 seconds.
+Registered in 0.002526 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.37 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 0.48 ms, found 3 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Package Manager log level set to [2]
 [Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Cannot connect to Unity Package Manager local server
 Mono: successfully reloaded assembly
-- Completed reload, in  0.965 seconds
+- Completed reload, in  0.927 seconds
 Domain Reload Profiling:
-	ReloadAssembly (966ms)
-		BeginReloadAssembly (82ms)
+	ReloadAssembly (928ms)
+		BeginReloadAssembly (79ms)
 			ExecutionOrderSort (0ms)
-			DisableScriptedObjects (4ms)
+			DisableScriptedObjects (3ms)
 			BackupInstance (0ms)
 			ReleaseScriptingObjects (0ms)
-			CreateAndSetChildDomain (12ms)
-		EndReloadAssembly (823ms)
-			LoadAssemblies (64ms)
+			CreateAndSetChildDomain (11ms)
+		EndReloadAssembly (782ms)
+			LoadAssemblies (62ms)
 			RebuildTransferFunctionScriptingTraits (0ms)
-			SetupTypeCache (164ms)
+			SetupTypeCache (148ms)
 			ReleaseScriptCaches (0ms)
-			RebuildScriptCaches (35ms)
-			SetupLoadedEditorAssemblies (554ms)
+			RebuildScriptCaches (28ms)
+			SetupLoadedEditorAssemblies (540ms)
 				LogAssemblyErrors (0ms)
 				InitializePlatformSupportModulesInManaged (3ms)
-				SetLoadedEditorAssemblies (0ms)
-				RefreshPlugins (0ms)
-				BeforeProcessingInitializeOnLoad (47ms)
-				ProcessInitializeOnLoadAttributes (487ms)
-				ProcessInitializeOnLoadMethodAttributes (12ms)
-				AfterProcessingInitializeOnLoad (4ms)
-				EditorAssembliesLoaded (0ms)
-			ExecutionOrderSort2 (0ms)
-			AwakeInstancesAfterBackupRestoration (5ms)
-Platform modules already initialized, skipping
-========================================================================
-Worker process is ready to serve import requests
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
-Refreshing native plugins compatible for Editor in 0.35 ms, found 3 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 3109 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 22 unused Assets / (46.6 KB). Loaded Objects now: 3601.
-Memory consumption went from 126.1 MB to 126.1 MB.
-Total: 2.063000 ms (FindLiveObjects: 0.151200 ms CreateObjectMapping: 0.041700 ms MarkObjects: 1.798200 ms  DeleteObjects: 0.070900 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
-  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
-  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
-  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
-  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
-  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
-  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
-  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-========================================================================
-Received Prepare
-Refreshing native plugins compatible for Editor in 1.90 ms, found 3 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 15 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 15 unused Assets / (21.9 KB). Loaded Objects now: 3601.
-Memory consumption went from 62.4 MB to 62.3 MB.
-Total: 1.478000 ms (FindLiveObjects: 0.144100 ms CreateObjectMapping: 0.038100 ms MarkObjects: 1.286300 ms  DeleteObjects: 0.009000 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
-  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
-  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
-  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
-  custom:CustomObjectIndexerAttribute: bc11b3a6c3213fcdd17b65e7da85e133 -> 
-  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
-  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
-  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
-  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
-  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.002398 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.39 ms, found 3 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Cannot connect to Unity Package Manager local server
-Mono: successfully reloaded assembly
-- Completed reload, in  0.952 seconds
-Domain Reload Profiling:
-	ReloadAssembly (952ms)
-		BeginReloadAssembly (90ms)
-			ExecutionOrderSort (0ms)
-			DisableScriptedObjects (3ms)
-			BackupInstance (0ms)
-			ReleaseScriptingObjects (0ms)
-			CreateAndSetChildDomain (19ms)
-		EndReloadAssembly (810ms)
-			LoadAssemblies (58ms)
-			RebuildTransferFunctionScriptingTraits (0ms)
-			SetupTypeCache (169ms)
-			ReleaseScriptCaches (1ms)
-			RebuildScriptCaches (31ms)
-			SetupLoadedEditorAssemblies (531ms)
-				LogAssemblyErrors (0ms)
-				InitializePlatformSupportModulesInManaged (4ms)
-				SetLoadedEditorAssemblies (0ms)
-				RefreshPlugins (0ms)
-				BeforeProcessingInitializeOnLoad (37ms)
-				ProcessInitializeOnLoadAttributes (475ms)
-				ProcessInitializeOnLoadMethodAttributes (11ms)
-				AfterProcessingInitializeOnLoad (4ms)
-				EditorAssembliesLoaded (0ms)
-			ExecutionOrderSort2 (0ms)
-			AwakeInstancesAfterBackupRestoration (4ms)
-Platform modules already initialized, skipping
-Refreshing native plugins compatible for Editor in 0.35 ms, found 3 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 3086 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 17 unused Assets / (22.0 KB). Loaded Objects now: 3604.
-Memory consumption went from 124.3 MB to 124.3 MB.
-Total: 1.516700 ms (FindLiveObjects: 0.136000 ms CreateObjectMapping: 0.038300 ms MarkObjects: 1.329800 ms  DeleteObjects: 0.012000 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
-  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
-  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
-  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
-  custom:CustomObjectIndexerAttribute: bc11b3a6c3213fcdd17b65e7da85e133 -> 
-  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
-  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
-  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
-  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
-  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-========================================================================
-Received Import Request.
-  Time since last request: 22985.954809 seconds.
-  path: Assets/Battle Game/Scripts/HPBar.cs
-  artifactKey: Guid(1e992e348b2f46c45910bad446ea2040) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Number of updated assets reloaded before import = 0
-Start importing Assets/Battle Game/Scripts/HPBar.cs using Guid(1e992e348b2f46c45910bad446ea2040) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '921a54526b47f86e2052e67f062678fb') in 0.026846 seconds 
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time since last request: 191.523187 seconds.
-  path: Assets/Battle Game/Scripts/HPBar.cs
-  artifactKey: Guid(1e992e348b2f46c45910bad446ea2040) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Number of updated assets reloaded before import = 0
-Start importing Assets/Battle Game/Scripts/HPBar.cs using Guid(1e992e348b2f46c45910bad446ea2040) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '53825678c7265c1fba27676d39a72991') in 0.001748 seconds 
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.002296 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.36 ms, found 3 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Cannot connect to Unity Package Manager local server
-Mono: successfully reloaded assembly
-- Completed reload, in  0.919 seconds
-Domain Reload Profiling:
-	ReloadAssembly (919ms)
-		BeginReloadAssembly (92ms)
-			ExecutionOrderSort (0ms)
-			DisableScriptedObjects (4ms)
-			BackupInstance (0ms)
-			ReleaseScriptingObjects (0ms)
-			CreateAndSetChildDomain (21ms)
-		EndReloadAssembly (773ms)
-			LoadAssemblies (58ms)
-			RebuildTransferFunctionScriptingTraits (0ms)
-			SetupTypeCache (161ms)
-			ReleaseScriptCaches (1ms)
-			RebuildScriptCaches (26ms)
-			SetupLoadedEditorAssemblies (514ms)
-				LogAssemblyErrors (0ms)
-				InitializePlatformSupportModulesInManaged (4ms)
-				SetLoadedEditorAssemblies (0ms)
-				RefreshPlugins (0ms)
-				BeforeProcessingInitializeOnLoad (34ms)
-				ProcessInitializeOnLoadAttributes (461ms)
-				ProcessInitializeOnLoadMethodAttributes (10ms)
-				AfterProcessingInitializeOnLoad (5ms)
-				EditorAssembliesLoaded (0ms)
-			ExecutionOrderSort2 (0ms)
-			AwakeInstancesAfterBackupRestoration (5ms)
-Platform modules already initialized, skipping
-Refreshing native plugins compatible for Editor in 0.33 ms, found 3 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 3086 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 17 unused Assets / (21.9 KB). Loaded Objects now: 3607.
-Memory consumption went from 124.3 MB to 124.3 MB.
-Total: 1.546000 ms (FindLiveObjects: 0.134800 ms CreateObjectMapping: 0.039300 ms MarkObjects: 1.357500 ms  DeleteObjects: 0.013700 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
-  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
-  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
-  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
-  custom:CustomObjectIndexerAttribute: bc11b3a6c3213fcdd17b65e7da85e133 -> 
-  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
-  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
-  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
-  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
-  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-========================================================================
-Received Prepare
-Registering precompiled user dll's ...
-Registered in 0.002595 seconds.
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.34 ms, found 3 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Cannot connect to Unity Package Manager local server
-Mono: successfully reloaded assembly
-- Completed reload, in  0.926 seconds
-Domain Reload Profiling:
-	ReloadAssembly (926ms)
-		BeginReloadAssembly (91ms)
-			ExecutionOrderSort (0ms)
-			DisableScriptedObjects (3ms)
-			BackupInstance (0ms)
-			ReleaseScriptingObjects (0ms)
-			CreateAndSetChildDomain (21ms)
-		EndReloadAssembly (784ms)
-			LoadAssemblies (53ms)
-			RebuildTransferFunctionScriptingTraits (0ms)
-			SetupTypeCache (153ms)
-			ReleaseScriptCaches (1ms)
-			RebuildScriptCaches (23ms)
-			SetupLoadedEditorAssemblies (536ms)
-				LogAssemblyErrors (0ms)
-				InitializePlatformSupportModulesInManaged (4ms)
-				SetLoadedEditorAssemblies (0ms)
-				RefreshPlugins (0ms)
-				BeforeProcessingInitializeOnLoad (36ms)
+				SetLoadedEditorAssemblies (1ms)
+				RefreshPlugins (1ms)
+				BeforeProcessingInitializeOnLoad (41ms)
 				ProcessInitializeOnLoadAttributes (479ms)
 				ProcessInitializeOnLoadMethodAttributes (12ms)
 				AfterProcessingInitializeOnLoad (4ms)
 				EditorAssembliesLoaded (0ms)
 			ExecutionOrderSort2 (0ms)
-			AwakeInstancesAfterBackupRestoration (5ms)
+			AwakeInstancesAfterBackupRestoration (4ms)
 Platform modules already initialized, skipping
-Refreshing native plugins compatible for Editor in 0.34 ms, found 3 plugins.
+========================================================================
+Worker process is ready to serve import requests
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Refreshing native plugins compatible for Editor in 0.33 ms, found 3 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 3086 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 17 unused Assets / (21.9 KB). Loaded Objects now: 3610.
-Memory consumption went from 124.3 MB to 124.3 MB.
-Total: 1.570800 ms (FindLiveObjects: 0.133300 ms CreateObjectMapping: 0.039300 ms MarkObjects: 1.383500 ms  DeleteObjects: 0.014200 ms)
+Unloading 3110 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 22 unused Assets / (46.6 KB). Loaded Objects now: 3602.
+Memory consumption went from 126.2 MB to 126.1 MB.
+Total: 1.642800 ms (FindLiveObjects: 0.137000 ms CreateObjectMapping: 0.038200 ms MarkObjects: 1.409500 ms  DeleteObjects: 0.057300 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
@@ -376,32 +167,114 @@ AssetImportParameters requested are different than current active one (requested
   custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
 ========================================================================
 Received Import Request.
-  Time since last request: 669.866047 seconds.
-  path: Assets/Instantiate & Destroy/Scripts/Create.cs
-  artifactKey: Guid(4ce0827df0576124c9c384b419d07798) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+  Time since last request: 8302.417692 seconds.
+  path: Assets/Animation Blend Tree
+  artifactKey: Guid(96bb5bbfc3237094e9603b161738808a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
 Number of updated assets reloaded before import = 0
-Start importing Assets/Instantiate & Destroy/Scripts/Create.cs using Guid(4ce0827df0576124c9c384b419d07798) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd83ad50119d2f6610bf10b3f3bb22c13') in 0.012887 seconds 
+Start importing Assets/Animation Blend Tree using Guid(96bb5bbfc3237094e9603b161738808a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0511cbd864ba92e13ed96633b5a49f00') in 0.008795 seconds 
 Number of asset objects unloaded after import = 0
 ========================================================================
 Received Import Request.
-  Time since last request: 579.064707 seconds.
-  path: Assets/Instantiate & Destroy/Scripts/Create.cs
-  artifactKey: Guid(4ce0827df0576124c9c384b419d07798) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+  Time since last request: 48.568861 seconds.
+  path: Assets/Animation Blend Tree/Scenes
+  artifactKey: Guid(03ae04b48d13a0649a805b529a73cdcd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
 Number of updated assets reloaded before import = 0
-Start importing Assets/Instantiate & Destroy/Scripts/Create.cs using Guid(4ce0827df0576124c9c384b419d07798) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8172a2ae8f6fb43bb2eb9463adfabed8') in 0.002211 seconds 
+Start importing Assets/Animation Blend Tree/Scenes using Guid(03ae04b48d13a0649a805b529a73cdcd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f189fe1bc832d43a2f5961f9281f50bb') in 0.005641 seconds 
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 1.480090 seconds.
+  path: Assets/Animation Blend Tree
+  artifactKey: Guid(96bb5bbfc3237094e9603b161738808a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Animation Blend Tree using Guid(96bb5bbfc3237094e9603b161738808a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '726f3a24d5a2d35d54837b99debc2611') in 0.002315 seconds 
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 3.208528 seconds.
+  path: Assets/Animation Blend Tree/Scripts
+  artifactKey: Guid(a3cd926356ff1fb44bde26bfcebd1221) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Animation Blend Tree/Scripts using Guid(a3cd926356ff1fb44bde26bfcebd1221) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a006b11f1b961b5c0b858bfcecbb05fc') in 0.005602 seconds 
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 17.937885 seconds.
+  path: Assets/Animation Blend Tree/Scenes/Animation Blend Tree.cs
+  artifactKey: Guid(311a53bf7d62ce44398d5a089bec5a28) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Animation Blend Tree/Scenes/Animation Blend Tree.cs using Guid(311a53bf7d62ce44398d5a089bec5a28) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b85ff8fe6d9e566e3053dd2f9389ae96') in 0.040781 seconds 
 Number of asset objects unloaded after import = 0
 ========================================================================
 Received Prepare
 Registering precompiled user dll's ...
-Registered in 0.002220 seconds.
+Registered in 0.002210 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.33 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 0.42 ms, found 3 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 [Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Cannot connect to Unity Package Manager local server
 Mono: successfully reloaded assembly
-- Completed reload, in  0.866 seconds
+- Completed reload, in  0.880 seconds
+Domain Reload Profiling:
+	ReloadAssembly (880ms)
+		BeginReloadAssembly (93ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (3ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (20ms)
+		EndReloadAssembly (735ms)
+			LoadAssemblies (56ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (146ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (21ms)
+			SetupLoadedEditorAssemblies (505ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (3ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (1ms)
+				BeforeProcessingInitializeOnLoad (40ms)
+				ProcessInitializeOnLoadAttributes (448ms)
+				ProcessInitializeOnLoadMethodAttributes (10ms)
+				AfterProcessingInitializeOnLoad (4ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (4ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.33 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3088 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 17 unused Assets / (21.9 KB). Loaded Objects now: 3606.
+Memory consumption went from 124.4 MB to 124.3 MB.
+Total: 1.506600 ms (FindLiveObjects: 0.143500 ms CreateObjectMapping: 0.040500 ms MarkObjects: 1.309800 ms  DeleteObjects: 0.012100 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:CustomObjectIndexerAttribute: bc11b3a6c3213fcdd17b65e7da85e133 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.002718 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.44 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Completed reload, in  0.865 seconds
 Domain Reload Profiling:
 	ReloadAssembly (866ms)
 		BeginReloadAssembly (92ms)
@@ -409,32 +282,32 @@ Domain Reload Profiling:
 			DisableScriptedObjects (3ms)
 			BackupInstance (0ms)
 			ReleaseScriptingObjects (0ms)
-			CreateAndSetChildDomain (22ms)
-		EndReloadAssembly (723ms)
-			LoadAssemblies (54ms)
+			CreateAndSetChildDomain (20ms)
+		EndReloadAssembly (722ms)
+			LoadAssemblies (58ms)
 			RebuildTransferFunctionScriptingTraits (0ms)
-			SetupTypeCache (137ms)
+			SetupTypeCache (140ms)
 			ReleaseScriptCaches (1ms)
 			RebuildScriptCaches (20ms)
-			SetupLoadedEditorAssemblies (504ms)
+			SetupLoadedEditorAssemblies (501ms)
 				LogAssemblyErrors (0ms)
 				InitializePlatformSupportModulesInManaged (3ms)
 				SetLoadedEditorAssemblies (0ms)
 				RefreshPlugins (0ms)
-				BeforeProcessingInitializeOnLoad (30ms)
-				ProcessInitializeOnLoadAttributes (458ms)
+				BeforeProcessingInitializeOnLoad (32ms)
+				ProcessInitializeOnLoadAttributes (452ms)
 				ProcessInitializeOnLoadMethodAttributes (10ms)
 				AfterProcessingInitializeOnLoad (4ms)
 				EditorAssembliesLoaded (0ms)
 			ExecutionOrderSort2 (0ms)
-			AwakeInstancesAfterBackupRestoration (4ms)
+			AwakeInstancesAfterBackupRestoration (5ms)
 Platform modules already initialized, skipping
-Refreshing native plugins compatible for Editor in 0.34 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 0.33 ms, found 3 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 3086 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 17 unused Assets / (21.9 KB). Loaded Objects now: 3613.
+Unloading 3087 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 18 unused Assets / (21.9 KB). Loaded Objects now: 3608.
 Memory consumption went from 124.4 MB to 124.3 MB.
-Total: 1.536400 ms (FindLiveObjects: 0.131300 ms CreateObjectMapping: 0.040300 ms MarkObjects: 1.352900 ms  DeleteObjects: 0.011400 ms)
+Total: 1.579800 ms (FindLiveObjects: 0.141900 ms CreateObjectMapping: 0.042600 ms MarkObjects: 1.382600 ms  DeleteObjects: 0.012100 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
@@ -450,45 +323,361 @@ AssetImportParameters requested are different than current active one (requested
   custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
 ========================================================================
 Received Import Request.
-  Time since last request: 91.139730 seconds.
-  path: Packages/com.unity.visualscripting/Editor/VisualScripting.Core/IconMap/AnimatorMessageListener@32x.png
-  artifactKey: Guid(9059e055aa673b3469a5c2896c0b8fb5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+  Time since last request: 30.193425 seconds.
+  path: Assets/Animation Blend Tree/Scenes/Animation Blend Tree.unity
+  artifactKey: Guid(d8b0bdc51116c8e42a93f0143c2fb96e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
 Number of updated assets reloaded before import = 0
-Start importing Packages/com.unity.visualscripting/Editor/VisualScripting.Core/IconMap/AnimatorMessageListener@32x.png using Guid(9059e055aa673b3469a5c2896c0b8fb5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f29b1b80e4e96505e34f825d5d141a95') in 0.070004 seconds 
-Number of asset objects unloaded after import = 2
+Start importing Assets/Animation Blend Tree/Scenes/Animation Blend Tree.unity using Guid(d8b0bdc51116c8e42a93f0143c2fb96e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0efa6d72eb46af1b5fef36428a7ec436') in 0.009594 seconds 
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 400.045557 seconds.
+  path: Assets/Animation Blend Tree/Models
+  artifactKey: Guid(21d3141e34b51e447ac97a371565a345) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Animation Blend Tree/Models using Guid(21d3141e34b51e447ac97a371565a345) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '021af4280a8867d6d44ba253d550cea7') in 0.005465 seconds 
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 9.233973 seconds.
+  path: Assets/Animation Blend Tree/Textures
+  artifactKey: Guid(153a7f48e86d41e4d9bc65012adc7e6b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Animation Blend Tree/Textures using Guid(153a7f48e86d41e4d9bc65012adc7e6b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7f8007d3cb8d9938c16e13e7d1847d89') in 0.004208 seconds 
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 5.710397 seconds.
+  path: Assets/Animation Blend Tree/Animators
+  artifactKey: Guid(32841706b042a66408999885be87fbe1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Animation Blend Tree/Animators using Guid(32841706b042a66408999885be87fbe1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5ca909ac2e6d38e83e7476b7d15f3b0d') in 0.005590 seconds 
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 7.061425 seconds.
+  path: Assets/Animation Blend Tree/Animations
+  artifactKey: Guid(b1e33378dc036ee4899f6f3d85f6e9e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Animation Blend Tree/Animations using Guid(b1e33378dc036ee4899f6f3d85f6e9e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4c9498acd4669d6b7c26540d68372fd0') in 0.004548 seconds 
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 945.097173 seconds.
+  path: Assets/Animation Blend Tree/Models/Exo Gray.fbx
+  artifactKey: Guid(0cc4654120c76cb4ba13cb3a78074a3a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Animation Blend Tree/Models/Exo Gray.fbx using Guid(0cc4654120c76cb4ba13cb3a78074a3a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b80b5dd59437322f0fc9c569997e1a71') in 0.182392 seconds 
+Number of asset objects unloaded after import = 266
+========================================================================
+Received Import Request.
+  Time since last request: 58.294828 seconds.
+  path: Assets/Animation Blend Tree/Models/Exo Gray.fbx
+  artifactKey: Guid(0cc4654120c76cb4ba13cb3a78074a3a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Animation Blend Tree/Models/Exo Gray.fbx using Guid(0cc4654120c76cb4ba13cb3a78074a3a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7e20f663e974d2f8f94119fabdf24384') in 0.095692 seconds 
+Number of asset objects unloaded after import = 271
+========================================================================
+Received Import Request.
+  Time since last request: 1.872616 seconds.
+  path: Assets/Animation Blend Tree/Models/Exo Gray.fbx
+  artifactKey: Guid(0cc4654120c76cb4ba13cb3a78074a3a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Animation Blend Tree/Models/Exo Gray.fbx using Guid(0cc4654120c76cb4ba13cb3a78074a3a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5d6fbbbf598c4a7e40cc6b83610965b1') in 0.059445 seconds 
+Number of asset objects unloaded after import = 271
+========================================================================
+Received Import Request.
+  Time since last request: 843.675945 seconds.
+  path: Assets/Animation Blend Tree/Animations/Exo Gray@Catwalk Walk Forward 03.fbx
+  artifactKey: Guid(bf4aa1e17a2af4f408e2e30d6c58e6bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Animation Blend Tree/Animations/Exo Gray@Catwalk Walk Forward 03.fbx using Guid(bf4aa1e17a2af4f408e2e30d6c58e6bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '12bc15b7bddb6413817388db002d6f72') in 0.011659 seconds 
+Number of asset objects unloaded after import = 229
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Animation Blend Tree/Animations/Exo Gray@Standing Walk Left.fbx
+  artifactKey: Guid(d1594479312be9d40970531cdb9711ec) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Animation Blend Tree/Animations/Exo Gray@Standing Walk Left.fbx using Guid(d1594479312be9d40970531cdb9711ec) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '99c02b9e871cc50896ceeb16414ef8ba') in 0.010176 seconds 
+Number of asset objects unloaded after import = 229
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Animation Blend Tree/Animations/Exo Gray@Standing Walk Right.fbx
+  artifactKey: Guid(e536012ca795f27409f9778e7ddd2094) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Animation Blend Tree/Animations/Exo Gray@Standing Walk Right.fbx using Guid(e536012ca795f27409f9778e7ddd2094) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4f2ac78612d6d9844348c71c4192af3a') in 0.008736 seconds 
+Number of asset objects unloaded after import = 229
+========================================================================
+Received Import Request.
+  Time since last request: 64.328655 seconds.
+  path: Assets/Animation Blend Tree/Animations/Exo Gray@Forward walk.fbx
+  artifactKey: Guid(bf4aa1e17a2af4f408e2e30d6c58e6bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Animation Blend Tree/Animations/Exo Gray@Forward walk.fbx using Guid(bf4aa1e17a2af4f408e2e30d6c58e6bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ed10fff5191e7ad578c7219505f851d2') in 0.006664 seconds 
+Number of asset objects unloaded after import = 229
+========================================================================
+Received Import Request.
+  Time since last request: 33.345193 seconds.
+  path: Assets/Animation Blend Tree/Animations/Exo Gray@Back walk.fbx
+  artifactKey: Guid(faa5451993bc55f418ce9c47d2e030f8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Animation Blend Tree/Animations/Exo Gray@Back walk.fbx using Guid(faa5451993bc55f418ce9c47d2e030f8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fb1e1b9c78229a462fe66f7ea680e890') in 0.007545 seconds 
+Number of asset objects unloaded after import = 229
+========================================================================
+Received Import Request.
+  Time since last request: 14.674984 seconds.
+  path: Assets/Animation Blend Tree/Animations/Exo Gray@Left Walk.fbx
+  artifactKey: Guid(d1594479312be9d40970531cdb9711ec) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Animation Blend Tree/Animations/Exo Gray@Left Walk.fbx using Guid(d1594479312be9d40970531cdb9711ec) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4847072172c08b29ed867efa20f9894e') in 0.007642 seconds 
+Number of asset objects unloaded after import = 229
+========================================================================
+Received Import Request.
+  Time since last request: 6.118676 seconds.
+  path: Assets/Animation Blend Tree/Animations/Exo Gray@Forward Walk.fbx
+  artifactKey: Guid(bf4aa1e17a2af4f408e2e30d6c58e6bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Animation Blend Tree/Animations/Exo Gray@Forward Walk.fbx using Guid(bf4aa1e17a2af4f408e2e30d6c58e6bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd2eeaccae978052d7a5f0276f940977e') in 0.006706 seconds 
+Number of asset objects unloaded after import = 229
+========================================================================
+Received Import Request.
+  Time since last request: 6.226007 seconds.
+  path: Assets/Animation Blend Tree/Animations/Exo Gray@Back Walk.fbx
+  artifactKey: Guid(faa5451993bc55f418ce9c47d2e030f8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Animation Blend Tree/Animations/Exo Gray@Back Walk.fbx using Guid(faa5451993bc55f418ce9c47d2e030f8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fd5d22cf92b8f273df73a3e5c4844b04') in 0.011269 seconds 
+Number of asset objects unloaded after import = 229
+========================================================================
+Received Import Request.
+  Time since last request: 10.068694 seconds.
+  path: Assets/Animation Blend Tree/Animations/Exo Gray@Right Walk.fbx
+  artifactKey: Guid(e536012ca795f27409f9778e7ddd2094) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Animation Blend Tree/Animations/Exo Gray@Right Walk.fbx using Guid(e536012ca795f27409f9778e7ddd2094) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ac1d778cc1aab13bfc8ec38842c58275') in 0.006195 seconds 
+Number of asset objects unloaded after import = 229
+========================================================================
+Received Import Request.
+  Time since last request: 48.818111 seconds.
+  path: Assets/Animation Blend Tree/Animators/Animator Controller.controller
+  artifactKey: Guid(a1bed35bb7515474c9aa1108afbde521) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Animation Blend Tree/Animators/Animator Controller.controller using Guid(a1bed35bb7515474c9aa1108afbde521) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '53167bc826e05c7b2d035e48fc7f0e1b') in 0.007846 seconds 
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 86.740138 seconds.
+  path: Assets/Animation Blend Tree/Animations/Exo Gray@Idle.fbx
+  artifactKey: Guid(c3cbae8e9a9ae8441a37d4d1acbde503) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Animation Blend Tree/Animations/Exo Gray@Idle.fbx using Guid(c3cbae8e9a9ae8441a37d4d1acbde503) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4bb9906d04b84bcef033b6a1f812327b') in 0.010530 seconds 
+Number of asset objects unloaded after import = 229
+========================================================================
+Received Import Request.
+  Time since last request: 894.019911 seconds.
+  path: Assets/Animation Blend Tree/Animations/Exo Gray@Idle.fbx
+  artifactKey: Guid(c3cbae8e9a9ae8441a37d4d1acbde503) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Animation Blend Tree/Animations/Exo Gray@Idle.fbx using Guid(c3cbae8e9a9ae8441a37d4d1acbde503) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'adb1cd92d262dc1e394faeb4ffbd2f40') in 0.004252 seconds 
+Number of asset objects unloaded after import = 229
+========================================================================
+Received Import Request.
+  Time since last request: 11.315254 seconds.
+  path: Assets/Animation Blend Tree/Animations/Exo Gray@Left Walk.fbx
+  artifactKey: Guid(d1594479312be9d40970531cdb9711ec) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Animation Blend Tree/Animations/Exo Gray@Left Walk.fbx using Guid(d1594479312be9d40970531cdb9711ec) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b3be68a0e27d753d2afacfdc500f9b37') in 0.003496 seconds 
+Number of asset objects unloaded after import = 229
+========================================================================
+Received Import Request.
+  Time since last request: 4.954195 seconds.
+  path: Assets/Animation Blend Tree/Animations/Exo Gray@Back Walk.fbx
+  artifactKey: Guid(faa5451993bc55f418ce9c47d2e030f8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Animation Blend Tree/Animations/Exo Gray@Back Walk.fbx using Guid(faa5451993bc55f418ce9c47d2e030f8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6dc314b56759790a10f215d8afafdf96') in 0.003913 seconds 
+Number of asset objects unloaded after import = 229
+========================================================================
+Received Import Request.
+  Time since last request: 3.638249 seconds.
+  path: Assets/Animation Blend Tree/Animations/Exo Gray@Forward Walk.fbx
+  artifactKey: Guid(bf4aa1e17a2af4f408e2e30d6c58e6bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Animation Blend Tree/Animations/Exo Gray@Forward Walk.fbx using Guid(bf4aa1e17a2af4f408e2e30d6c58e6bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6e24e6f2b6f8558cb86aba18046d6839') in 0.004654 seconds 
+Number of asset objects unloaded after import = 229
+========================================================================
+Received Import Request.
+  Time since last request: 2.810076 seconds.
+  path: Assets/Animation Blend Tree/Animations/Exo Gray@Right Walk.fbx
+  artifactKey: Guid(e536012ca795f27409f9778e7ddd2094) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Animation Blend Tree/Animations/Exo Gray@Right Walk.fbx using Guid(e536012ca795f27409f9778e7ddd2094) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8e9c7039febfdb1306ac379bc8131209') in 0.003503 seconds 
+Number of asset objects unloaded after import = 229
+========================================================================
+Received Import Request.
+  Time since last request: 995.665192 seconds.
+  path: Assets/Animation Blend Tree/Scripts/CharacterControl.cs
+  artifactKey: Guid(b3b733484795bba4e886a0c4f08ce7ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Animation Blend Tree/Scripts/CharacterControl.cs using Guid(b3b733484795bba4e886a0c4f08ce7ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cd45edec925afff49080513532c57aaf') in 0.006555 seconds 
+Number of asset objects unloaded after import = 0
 ========================================================================
 Received Prepare
 Registering precompiled user dll's ...
-Registered in 0.003632 seconds.
+Registered in 0.002596 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.36 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 0.35 ms, found 3 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 [Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Cannot connect to Unity Package Manager local server
 Mono: successfully reloaded assembly
-- Completed reload, in  0.934 seconds
+- Completed reload, in  0.921 seconds
 Domain Reload Profiling:
-	ReloadAssembly (934ms)
+	ReloadAssembly (922ms)
 		BeginReloadAssembly (94ms)
 			ExecutionOrderSort (0ms)
-			DisableScriptedObjects (3ms)
+			DisableScriptedObjects (2ms)
 			BackupInstance (0ms)
 			ReleaseScriptingObjects (0ms)
-			CreateAndSetChildDomain (23ms)
-		EndReloadAssembly (787ms)
-			LoadAssemblies (56ms)
+			CreateAndSetChildDomain (22ms)
+		EndReloadAssembly (775ms)
+			LoadAssemblies (57ms)
 			RebuildTransferFunctionScriptingTraits (0ms)
-			SetupTypeCache (157ms)
+			SetupTypeCache (149ms)
 			ReleaseScriptCaches (1ms)
-			RebuildScriptCaches (25ms)
-			SetupLoadedEditorAssemblies (534ms)
+			RebuildScriptCaches (20ms)
+			SetupLoadedEditorAssemblies (533ms)
 				LogAssemblyErrors (0ms)
 				InitializePlatformSupportModulesInManaged (3ms)
 				SetLoadedEditorAssemblies (0ms)
 				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (34ms)
+				ProcessInitializeOnLoadAttributes (479ms)
+				ProcessInitializeOnLoadMethodAttributes (11ms)
+				AfterProcessingInitializeOnLoad (4ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (6ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.35 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3088 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 17 unused Assets / (21.9 KB). Loaded Objects now: 3657.
+Memory consumption went from 141.9 MB to 141.9 MB.
+Total: 1.747700 ms (FindLiveObjects: 0.143200 ms CreateObjectMapping: 0.041200 ms MarkObjects: 1.547400 ms  DeleteObjects: 0.015000 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:CustomObjectIndexerAttribute: bc11b3a6c3213fcdd17b65e7da85e133 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 901.066724 seconds.
+  path: Assets/Animation Blend Tree/Scripts/CharacterControl.cs
+  artifactKey: Guid(b3b733484795bba4e886a0c4f08ce7ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Animation Blend Tree/Scripts/CharacterControl.cs using Guid(b3b733484795bba4e886a0c4f08ce7ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '569eb59b3d6f93b7c91d32b0992cc0ca') in 0.016958 seconds 
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.002448 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.41 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Completed reload, in  0.891 seconds
+Domain Reload Profiling:
+	ReloadAssembly (892ms)
+		BeginReloadAssembly (92ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (3ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (21ms)
+		EndReloadAssembly (747ms)
+			LoadAssemblies (56ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (140ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (24ms)
+			SetupLoadedEditorAssemblies (518ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (3ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (34ms)
+				ProcessInitializeOnLoadAttributes (465ms)
+				ProcessInitializeOnLoadMethodAttributes (10ms)
+				AfterProcessingInitializeOnLoad (4ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (5ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.33 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3088 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 17 unused Assets / (21.9 KB). Loaded Objects now: 3660.
+Memory consumption went from 141.9 MB to 141.9 MB.
+Total: 1.836800 ms (FindLiveObjects: 0.146300 ms CreateObjectMapping: 0.047400 ms MarkObjects: 1.629000 ms  DeleteObjects: 0.013300 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:CustomObjectIndexerAttribute: bc11b3a6c3213fcdd17b65e7da85e133 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.002584 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.34 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Completed reload, in  0.913 seconds
+Domain Reload Profiling:
+	ReloadAssembly (913ms)
+		BeginReloadAssembly (87ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (3ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (17ms)
+		EndReloadAssembly (775ms)
+			LoadAssemblies (56ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (145ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (24ms)
+			SetupLoadedEditorAssemblies (535ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (4ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (0ms)
 				BeforeProcessingInitializeOnLoad (35ms)
-				ProcessInitializeOnLoadAttributes (478ms)
+				ProcessInitializeOnLoadAttributes (480ms)
 				ProcessInitializeOnLoadMethodAttributes (12ms)
 				AfterProcessingInitializeOnLoad (4ms)
 				EditorAssembliesLoaded (0ms)
@@ -497,10 +686,10 @@ Domain Reload Profiling:
 Platform modules already initialized, skipping
 Refreshing native plugins compatible for Editor in 0.36 ms, found 3 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 3086 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 17 unused Assets / (21.9 KB). Loaded Objects now: 3619.
-Memory consumption went from 124.4 MB to 124.4 MB.
-Total: 1.718700 ms (FindLiveObjects: 0.180300 ms CreateObjectMapping: 0.041900 ms MarkObjects: 1.481100 ms  DeleteObjects: 0.014800 ms)
+Unloading 3088 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 17 unused Assets / (21.9 KB). Loaded Objects now: 3663.
+Memory consumption went from 141.9 MB to 141.9 MB.
+Total: 1.819500 ms (FindLiveObjects: 0.152600 ms CreateObjectMapping: 0.042300 ms MarkObjects: 1.610200 ms  DeleteObjects: 0.013400 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
@@ -517,48 +706,48 @@ AssetImportParameters requested are different than current active one (requested
 ========================================================================
 Received Prepare
 Registering precompiled user dll's ...
-Registered in 0.003159 seconds.
+Registered in 0.002534 seconds.
 Begin MonoManager ReloadAssembly
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 0.48 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 0.39 ms, found 3 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 [Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Cannot connect to Unity Package Manager local server
 Mono: successfully reloaded assembly
-- Completed reload, in  0.904 seconds
+- Completed reload, in  0.901 seconds
 Domain Reload Profiling:
-	ReloadAssembly (905ms)
+	ReloadAssembly (902ms)
 		BeginReloadAssembly (89ms)
 			ExecutionOrderSort (0ms)
 			DisableScriptedObjects (3ms)
 			BackupInstance (0ms)
 			ReleaseScriptingObjects (0ms)
-			CreateAndSetChildDomain (21ms)
-		EndReloadAssembly (760ms)
+			CreateAndSetChildDomain (19ms)
+		EndReloadAssembly (761ms)
 			LoadAssemblies (55ms)
 			RebuildTransferFunctionScriptingTraits (0ms)
-			SetupTypeCache (147ms)
+			SetupTypeCache (144ms)
 			ReleaseScriptCaches (1ms)
-			RebuildScriptCaches (24ms)
-			SetupLoadedEditorAssemblies (521ms)
+			RebuildScriptCaches (21ms)
+			SetupLoadedEditorAssemblies (529ms)
 				LogAssemblyErrors (0ms)
 				InitializePlatformSupportModulesInManaged (3ms)
 				SetLoadedEditorAssemblies (0ms)
-				RefreshPlugins (1ms)
-				BeforeProcessingInitializeOnLoad (34ms)
-				ProcessInitializeOnLoadAttributes (468ms)
-				ProcessInitializeOnLoadMethodAttributes (11ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (33ms)
+				ProcessInitializeOnLoadAttributes (474ms)
+				ProcessInitializeOnLoadMethodAttributes (13ms)
 				AfterProcessingInitializeOnLoad (4ms)
 				EditorAssembliesLoaded (0ms)
 			ExecutionOrderSort2 (0ms)
 			AwakeInstancesAfterBackupRestoration (5ms)
 Platform modules already initialized, skipping
-Refreshing native plugins compatible for Editor in 0.37 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 0.42 ms, found 3 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 3086 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 17 unused Assets / (21.9 KB). Loaded Objects now: 3622.
-Memory consumption went from 124.4 MB to 124.4 MB.
-Total: 1.754000 ms (FindLiveObjects: 0.137100 ms CreateObjectMapping: 0.039400 ms MarkObjects: 1.563200 ms  DeleteObjects: 0.013800 ms)
+Unloading 3088 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 17 unused Assets / (22.0 KB). Loaded Objects now: 3666.
+Memory consumption went from 141.9 MB to 141.9 MB.
+Total: 1.614100 ms (FindLiveObjects: 0.156000 ms CreateObjectMapping: 0.043900 ms MarkObjects: 1.399000 ms  DeleteObjects: 0.014300 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
@@ -574,84 +763,118 @@ AssetImportParameters requested are different than current active one (requested
   custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
 ========================================================================
 Received Import Request.
-  Time since last request: 1430.220960 seconds.
-  path: Assets/Battle Game/Scenes/Battle Game Scene.unity
-  artifactKey: Guid(6eede4cca3099124aa45fdf14af0bd16) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+  Time since last request: 563.645134 seconds.
+  path: Assets/Animation Blend Tree/Render Textures
+  artifactKey: Guid(a4fa7270d6f91724a8f2a30f3f4aba6c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
 Number of updated assets reloaded before import = 0
-Start importing Assets/Battle Game/Scenes/Battle Game Scene.unity using Guid(6eede4cca3099124aa45fdf14af0bd16) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b60dcdba7570787634c00b6be0638a04') in 0.014360 seconds 
+Start importing Assets/Animation Blend Tree/Render Textures using Guid(a4fa7270d6f91724a8f2a30f3f4aba6c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5a0bd65bf507d39c5b4d1dae94b5a0c4') in 0.016833 seconds 
 Number of asset objects unloaded after import = 0
 ========================================================================
 Received Import Request.
-  Time since last request: 8.902368 seconds.
-  path: Assets/Battle Game/Scenes/Title.unity
-  artifactKey: Guid(8118bd733c3d00543a590ca9c927e608) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+  Time since last request: 62.637478 seconds.
+  path: Assets/Animation Blend Tree/Render Textures/New Render Texture.renderTexture
+  artifactKey: Guid(4bef6c26610083a4b9d7669f8d091400) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
 Number of updated assets reloaded before import = 0
-Start importing Assets/Battle Game/Scenes/Title.unity using Guid(8118bd733c3d00543a590ca9c927e608) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '16258c34f4b81605ab204351c0dae7db') in 0.005762 seconds 
-Number of asset objects unloaded after import = 0
+Start importing Assets/Animation Blend Tree/Render Textures/New Render Texture.renderTexture using Guid(4bef6c26610083a4b9d7669f8d091400) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5c9e0babe8eb48949e81316a79541fd2') in 0.033034 seconds 
+Number of asset objects unloaded after import = 2
 ========================================================================
 Received Import Request.
-  Time since last request: 431.740166 seconds.
-  path: Assets/Battle Game/RPG Unitframe #1/img/characters.png
-  artifactKey: Guid(9df566abd94e2d1499ef7aecbf0f7235) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+  Time since last request: 6.815580 seconds.
+  path: Assets/Animation Blend Tree/Render Textures/Render Texture.renderTexture
+  artifactKey: Guid(4bef6c26610083a4b9d7669f8d091400) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
 Number of updated assets reloaded before import = 0
-Start importing Assets/Battle Game/RPG Unitframe #1/img/characters.png using Guid(9df566abd94e2d1499ef7aecbf0f7235) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '367f16c03d11d65f1c15865d9a1b669b') in 0.080647 seconds 
-Number of asset objects unloaded after import = 4
+Start importing Assets/Animation Blend Tree/Render Textures/Render Texture.renderTexture using Guid(4bef6c26610083a4b9d7669f8d091400) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '37629d9dd762c8d003da1b369bde3a4a') in 0.011650 seconds 
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.002392 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.49 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Completed reload, in  0.927 seconds
+Domain Reload Profiling:
+	ReloadAssembly (927ms)
+		BeginReloadAssembly (92ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (3ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (21ms)
+		EndReloadAssembly (783ms)
+			LoadAssemblies (56ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (147ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (25ms)
+			SetupLoadedEditorAssemblies (541ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (3ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (1ms)
+				BeforeProcessingInitializeOnLoad (35ms)
+				ProcessInitializeOnLoadAttributes (485ms)
+				ProcessInitializeOnLoadMethodAttributes (12ms)
+				AfterProcessingInitializeOnLoad (5ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (5ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.34 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3088 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 17 unused Assets / (21.9 KB). Loaded Objects now: 3671.
+Memory consumption went from 141.9 MB to 141.9 MB.
+Total: 1.704500 ms (FindLiveObjects: 0.146600 ms CreateObjectMapping: 0.040500 ms MarkObjects: 1.500900 ms  DeleteObjects: 0.015800 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:CustomObjectIndexerAttribute: bc11b3a6c3213fcdd17b65e7da85e133 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
 ========================================================================
 Received Import Request.
-  Time since last request: 2.509401 seconds.
-  path: Assets/Battle Game/RPG Unitframe #1/img/uf_bar_b_health.png
-  artifactKey: Guid(26f8c775a276da347a1cc9a82ec1ac45) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+  Time since last request: 395.861046 seconds.
+  path: Assets/Animation Blend Tree/Textures/BODY_diffuse.png
+  artifactKey: Guid(d3e9e76d4ffd6b24d94a23af93119dd3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
 Number of updated assets reloaded before import = 0
-Start importing Assets/Battle Game/RPG Unitframe #1/img/uf_bar_b_health.png using Guid(26f8c775a276da347a1cc9a82ec1ac45) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '23d283851503b65d48eecbc56997091b') in 0.024705 seconds 
-Number of asset objects unloaded after import = 3
+Start importing Assets/Animation Blend Tree/Textures/BODY_diffuse.png using Guid(d3e9e76d4ffd6b24d94a23af93119dd3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e75bf164245de69644de27428ee4c9bf') in 0.048821 seconds 
+Number of asset objects unloaded after import = 2
 ========================================================================
 Received Import Request.
-  Time since last request: 0.001728 seconds.
-  path: Assets/Battle Game/RPG Unitframe #1/img/uf_bg_elite.png
-  artifactKey: Guid(249c667fdd6ca9746a08abdb3f9ecbf5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+  Time since last request: 0.000016 seconds.
+  path: Assets/Animation Blend Tree/Textures/BODY_specular.png
+  artifactKey: Guid(9cbce46d4ecd7684693ae4c2b5836f63) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
 Number of updated assets reloaded before import = 0
-Start importing Assets/Battle Game/RPG Unitframe #1/img/uf_bg_elite.png using Guid(249c667fdd6ca9746a08abdb3f9ecbf5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '12baf4fa937bb6f3b5bb94b02465efa4') in 0.033867 seconds 
-Number of asset objects unloaded after import = 3
+Start importing Assets/Animation Blend Tree/Textures/BODY_specular.png using Guid(9cbce46d4ecd7684693ae4c2b5836f63) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0a664c365a0c5bc7eaf5d1b63d8f43dc') in 0.017529 seconds 
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Animation Blend Tree/Textures/EXO_diffuse.png
+  artifactKey: Guid(9e03bf6871d475e47a4b6ea9033259ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Animation Blend Tree/Textures/EXO_diffuse.png using Guid(9e03bf6871d475e47a4b6ea9033259ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd5c1d926f7e6c779e8aed05dbb19f663') in 0.040041 seconds 
+Number of asset objects unloaded after import = 2
 ========================================================================
 Received Import Request.
   Time since last request: 0.000012 seconds.
-  path: Assets/Battle Game/RPG Unitframe #1/img/uf_level_elite.png
-  artifactKey: Guid(b0ff1455934bfa649a913c7df1a68eea) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+  path: Assets/Animation Blend Tree/Textures/EXO_specular.png
+  artifactKey: Guid(b9452ef430bdcb447b529ffe540be310) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
 Number of updated assets reloaded before import = 0
-Start importing Assets/Battle Game/RPG Unitframe #1/img/uf_level_elite.png using Guid(b0ff1455934bfa649a913c7df1a68eea) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9a59cf15474c0e9339b35e4624b9ea41') in 0.020927 seconds 
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time since last request: 0.000013 seconds.
-  path: Assets/Battle Game/RPG Unitframe #1/img/uf_frame_mask.png
-  artifactKey: Guid(0c39c31525591a44db3f44e321868e7d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Number of updated assets reloaded before import = 0
-Start importing Assets/Battle Game/RPG Unitframe #1/img/uf_frame_mask.png using Guid(0c39c31525591a44db3f44e321868e7d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '54aa2001bc55daaee1f62264f2523355') in 0.021094 seconds 
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time since last request: 0.000012 seconds.
-  path: Assets/Battle Game/RPG Unitframe #1/img/uf_bar_sm_tonus.png
-  artifactKey: Guid(3f0defd9ddd8fea4f8512cf591ff2bd8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Number of updated assets reloaded before import = 0
-Start importing Assets/Battle Game/RPG Unitframe #1/img/uf_bar_sm_tonus.png using Guid(3f0defd9ddd8fea4f8512cf591ff2bd8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4e22aefdf7c833b5774578218d1500b1') in 0.017143 seconds 
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time since last request: 0.000012 seconds.
-  path: Assets/Battle Game/RPG Unitframe #1/img/uf_level_simple.png
-  artifactKey: Guid(8c9efb6355add18458a9b2b17beed3ae) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Number of updated assets reloaded before import = 0
-Start importing Assets/Battle Game/RPG Unitframe #1/img/uf_level_simple.png using Guid(8c9efb6355add18458a9b2b17beed3ae) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd9763cbe2fd3c246220753638073871f') in 0.017058 seconds 
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time since last request: 0.000013 seconds.
-  path: Assets/Battle Game/RPG Unitframe #1/img/uf_bg_halfelite.png
-  artifactKey: Guid(242533a432db38445a05f4fcab39de7b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Number of updated assets reloaded before import = 0
-Start importing Assets/Battle Game/RPG Unitframe #1/img/uf_bg_halfelite.png using Guid(242533a432db38445a05f4fcab39de7b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c23c5fce717dcd09715895665b43bafc') in 0.022226 seconds 
-Number of asset objects unloaded after import = 3
+Start importing Assets/Animation Blend Tree/Textures/EXO_specular.png using Guid(b9452ef430bdcb447b529ffe540be310) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5db3dc91f1c1b3e02eaa1a456e81c41b') in 0.025372 seconds 
+Number of asset objects unloaded after import = 2
 Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
 AssetImportWorker is now disconnected from the server
 Process exiting
