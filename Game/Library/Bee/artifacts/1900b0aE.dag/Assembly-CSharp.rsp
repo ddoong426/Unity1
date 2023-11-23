@@ -381,6 +381,8 @@
 "Assets/Physics/Scripts/PhysicsManager.cs"
 "Assets/Rotation/Scripts/Observe.cs"
 "Assets/Rotation/Scripts/Revolution.cs"
+"Assets/Sound/Scripts/AudioManager.cs"
+"Assets/Sound/Scripts/Drone.cs"
 "Assets/Supercyan Character Pack Zombie Sample/Scripts/ZombieCameraLogic.cs"
 "Assets/Supercyan Character Pack Zombie Sample/Scripts/ZombieCharacterControl.cs"
 "Assets/Supercyan Character Pack Zombie Sample/Scripts/ZombieFree.cs"
